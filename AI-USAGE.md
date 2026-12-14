@@ -26,4 +26,4 @@ Untuk menjaga keaslian eksperimen, perangkat AI **tidak** digunakan untuk:
 
 ## 3. Pernyataan Integritas Akademik
 
-Saya menyatakan bahwa seluruh kode yang tersimpan di dalam repositori ini telah saya jalankan, uji, dan pahami alur kerjanya secara mandiri, serta seluruh hasil evaluasi yang dilaporkan merupakan keluaran asli dari eksekusi program pada data yang digunakan.
+Kami menyatakan bahwa seluruh kode yang tersimpan di dalam repositori ini telah kami jalankan, uji, dan pahami alur kerjanya secara mandiri, serta seluruh hasil evaluasi yang dilaporkan merupakan keluaran asli dari eksekusi program pada data yang digunakan.

@@ -43,3 +43,5 @@ cd ml-uts-mushroom-classification
 pip install -r requirements.txt
 jupyter notebook notebooks/01_uts_mushroom_mitchell.ipynb
 ```
+## 6. Transparansi Penggunaan AI
+Rincian pemanfaatan alat bantu AI dalam penyusunan proyek ini didokumentasikan secara terbuka pada berkas [AI-USAGE.md](AI-USAGE.md).

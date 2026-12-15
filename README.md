@@ -34,7 +34,8 @@ Implementasi dan evaluasi komparatif tiga algoritma dasar *supervised learning* 
 *(Catatan: Sesuaikan angka tepat pada tabel di atas dengan output Sel 3 notebook kamu).*
 
 ### Visualisasi Aturan Pohon Keputusan (3 Level Teratas)
-![Aturan Decision Tree](results/decision_tree_top3.png)
+![Aturan Decision Tree](results/Decision_Tree.png)
+![Hasil](result/Tes-Hasil-ML.png)
 
 ## 5. Cara Menjalankan Proyek
 ```bash
